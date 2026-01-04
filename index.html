@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>牛渝文 · AI 创业者 · 国学爱好者</title>
+  <meta name="description" content="牛渝文 — AI、创业者、国学爱好者。校园VC、AI教育、校园运营与项目变现实践者。" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2280%22>牛</text></svg>">
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&family=Noto+Sans+SC:wght@400;700&display=swap" rel="stylesheet">
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" crossorigin="anonymous" />
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Particle canvas -->
+  <div id="tsparticles" class="particles-bg" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="logo" href="#">牛渝文</a>
+      <nav class="nav" aria-label="主导航">
+        <a href="#about">关于</a>
+        <a href="#achievements">成就</a>
+        <a href="#projects">项目</a>
+        <a href="#contact">联系</a>
+      </nav>
+      <div class="actions">
+        <button class="btn small ghost" id="btn-theme" title="切换主题"><i class="fa-solid fa-sun"></i></button>
+        <button class="btn small" id="btn-resume">下载简历</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero container" id="hero">
+      <div class="hero-left reveal">
+        <div class="eyebrow">Hi, 我是</div>
+        <h1 class="name">
+          牛渝文
+          <span class="accent">· AI 创业者 · 国学爱好者</span>
+        </h1>
+        <p class="lead">将大模型与教育、校园运营相结合，擅长把技术做成能直接落地的产品与活动。</p>
+
+        <div class="hero-ctas">
+          <a class="btn primary" href="#projects">查看项目</a>
+          <a class="btn ghost" href="#contact">联系我</a>
+        </div>
+
+        <ul class="hero-meta">
+          <li><i class="fa-solid fa-location-dot"></i> 西安</li>
+          <li><i class="fa-solid fa-user-graduate"></i> 校园VC / 创业训练营学员</li>
+          <li><i class="fa-solid fa-calendar"></i> 21岁</li>
+        </ul>
+
+        <div class="socials">
+          <a href="#" aria-label="微博"><i class="fa-brands fa-weibo"></i></a>
+          <a href="#" aria-label="微信"><i class="fa-solid fa-qrcode"></i></a>
+          <a href="mailto:youremail@example.com" aria-label="邮箱"><i class="fa-solid fa-envelope"></i></a>
+        </div>
+      </div>
+
+      <div class="hero-right">
+        <!-- decorative blob -->
+        <svg class="blob" viewBox="0 0 600 600" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <defs>
+            <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#7c5cff"/>
+              <stop offset="100%" stop-color="#3ad6ff"/>
+            </linearGradient>
+            <filter id="f1" x="-50%" y="-50%" width="200%" height="200%">
+              <feGaussianBlur stdDeviation="30" />
+            </filter>
+          </defs>
+          <g filter="url(#f1)" opacity="0.95">
+            <path fill="url(#g1)" d="M421,336Q397,422,313,451Q229,480,156,434Q83,388,86,302Q89,216,153,149Q217,82,305,96Q393,110,439,186Q485,262,421,336Z"/>
+          </g>
+        </svg>
+
+        <div class="card profile-card reveal">
+          <div class="avatar-wrap">
+            <!-- Replace with your photo: <img src="avatar.jpg" alt="牛渝文"> -->
+            <div class="avatar">牛</div>
+          </div>
+          <div class="profile-body">
+            <h3>牛渝文</h3>
+            <p class="muted">AI、创业者、国学爱好者 — 西安</p>
+            <div class="stats">
+              <div class="stat">
+                <div class="num" data-target="10000">0</div>
+                <div class="label">校园流量</div>
+              </div>
+              <div class="divider"></div>
+              <div class="stat">
+                <div class="num" data-target="10000">0</div>
+                <div class="label">项目变现（累计）</div>
+              </div>
+            </div>
+            <a class="btn small block" href="#achievements">查看成就</a>
+          </div>
+        </div>
+
+        <div class="card quick pitch reveal">
+          <h4>一句话介绍</h4>
+          <p>把大模型能力转到教育和校园场景，擅长增长与活动策划，强调产品的可落地性。</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="container section about reveal">
+      <h2>关于我</h2>
+      <div class="about-grid">
+        <div class="card">
+          <p><strong>姓名：</strong>牛渝文</p>
+          <p><strong>年龄：</strong>21</p>
+          <p><strong>所在地：</strong>西安</p>
+          <p><strong>擅长：</strong>大模型开发、AI教育、校园运营、创业实战</p>
+        </div>
+        <div class="card">
+          <p>我关注把 AI 技术变成能落地的产品，并在校园生态与青少年教育中实践。曾参与讯飞星火大模型开发者大赛、担任 Mindverse 校园大使并参与青少年 AI 教育项目的创始团队。</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="achievements" class="container section reveal">
+      <h2>个人成就</h2>
+      <div class="achieve-grid">
+        <div class="achieve-card card">
+          <h3>校园VC 数创精英班二期</h3>
+          <p>优秀学员</p>
+        </div>
+        <div class="achieve-card card">
+          <h3>讯飞星火</h3>
+          <p>大模型开发者大赛参与者</p>
+        </div>
+        <div class="achieve-card card">
+          <h3>Mindverse (HongKong)</h3>
+          <p>校园大使</p>
+        </div>
+        <div class="achieve-card card">
+          <h3>咪豆科（青少年AI教育）</h3>
+          <p>创始团队成员</p>
+        </div>
+        <div class="achieve-card card">
+          <h3>操盘项目</h3>
+          <p>脱单盲盒活动 & 校园流量运营</p>
+        </div>
+        <div class="achieve-card card">
+          <h3>媒体与分享</h3>
+          <p>受邀中国青年报、Datawhale 分享；曾任《AI搞钱周刊》副组长</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="container section reveal">
+      <h2>代表项目</h2>
+      <div class="cards">
+        <article class="project-card card">
+          <h3>校园 AI 项目</h3>
+          <p>课堂与社群产品，实现校内变现并积累用户流量。</p>
+        </article>
+        <article class="project-card card">
+          <h3>青少年 AI 教育</h3>
+          <p>参与课程设计与校园推广，提升触达与转化效率。</p>
+        </article>
+        <article class="project-card card">
+          <h3>脱单盲盒</h3>
+          <p>活动策划与执行，带来高参与与显著转化。</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="container section reveal">
+      <h2>联系我</h2>
+      <p>邮箱（示例）：<a href="mailto:youremail@example.com">youremail@example.com</a></p>
+      <form id="contact-form" class="contact-form" onsubmit="return submitContact(event)">
+        <input type="text" name="name" placeholder="你的姓名" required />
+        <input type="email" name="email" placeholder="邮箱" required />
+        <textarea name="message" rows="4" placeholder="写点什么..." required></textarea>
+        <button class="btn primary" type="submit">发送消息</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© 2026 牛渝文 · 版权所有</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/tsparticles@2.11.1/tsparticles.bundle.min.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
